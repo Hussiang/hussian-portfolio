@@ -1,64 +1,81 @@
-# Shaik Gulam Hussian — Cloud & Operations Portfolio
+# Shaik Gulam Hussian
 
-Portfolio: https://hussiang.github.io/hussian-portfolio/  
-LinkedIn: https://www.linkedin.com/in/gulam-hussian  
-GitHub: https://github.com/Hussiang
+**Associate Cloud Engineer | Cloud Operations | AWS | Linux | Automation**
 
-## Professional focus
+Hyderabad, India
 
-Production operations and workflow automation professional transitioning toward Associate Cloud Engineer and Cloud Operations Engineer roles.
+- LinkedIn: https://www.linkedin.com/in/gulam-hussian
+- GitHub: https://github.com/Hussiang
+- Portfolio: https://hussiang.github.io/hussian-portfolio/
 
-- 4+ years in production-facing operations at Amazon.
-- AWS operational exposure using the AWS Management Console and CLI with EC2, IAM and CloudWatch.
-- Experience with SQL-assisted operational analysis, Excel validation, QuickSight dashboards and browser-based workflow automation.
-- Hands-on cloud and DevOps learning through personal projects.
+## Profile
 
-## Professional experience
+Production Operations Specialist with 4+ years of experience at Amazon, working across production support, operational troubleshooting, workflow automation and process improvement.
 
-**Amazon — Content Operations Specialist | July 2022–Present**
+My professional experience includes investigating operational issues, using AWS services such as EC2, IAM and CloudWatch for assigned operational activities, analysing operational data with SQL-assisted extraction, and improving repetitive workflows through browser-based automation.
 
-Work across OEM, Video Support and Workflow processes. Activities include operational investigation, AWS resource inspection, CloudWatch log review, assigned configuration and deployment-related support, SQL-assisted analysis, and AI-assisted browser automation.
+Alongside my work experience, I have been developing practical cloud and DevOps skills through hands-on projects involving AWS, Kubernetes, Docker, Linux and Python automation. I am targeting Associate Cloud Engineer and Cloud Operations roles.
 
-Automation impact (comparative estimates):
-- Individual ticket processing: approximately 5 minutes to 2 minutes.
-- End-to-end workflow duration: approximately 8 hours to 3 hours.
+## Professional Experience
 
-## Selected projects
+### Amazon — Content Operations Specialist
+**July 2022 – Present | Hyderabad, India**
 
-### AWS EKS application deployment — guided hands-on implementation
+- Support production operations across OEM, Video Support and Workflow processes, investigating workflow discrepancies and coordinating with relevant teams to resolve issues.
+- Use AWS Management Console and AWS CLI to inspect EC2 resources, review CloudWatch logs, and carry out assigned configuration changes and deployment-related operational activities involving EC2 and IAM.
+- Identify repetitive tasks in brand research and ticket processing and contribute to browser automation solutions using JavaScript and Tampermonkey.
+- Work on automation requirements, review AI-assisted code, test workflows against production tickets and suggest improvements based on execution results.
+- Validate automation outcomes, including reason-code selection, ticket submission, duplicate-submission safeguards and loading of subsequent tickets.
+- Contributed to team-wide adoption of automation that reduced estimated individual ticket-processing time from approximately 5 minutes to 2 minutes. Overall workflow duration decreased from approximately 8 hours to 3 hours.
+- Use SQL-assisted data extraction, Excel validation and Amazon QuickSight dashboards to investigate operational gaps and support process decisions.
+- Independently investigate brand and seller enrollment issues and missing product manuals using operational data, ASIN-level research and manufacturer websites; share findings with management for further review.
 
-- Created an EKS cluster using AWS Console and AWS CLI with assistance.
-- Deployed an application by modifying Kubernetes manifests.
-- Integrated Amazon ECR with EKS.
-- Investigated Pod scheduling and CrashLoopBackOff issues, IAM access failures and Service connectivity.
-- Exposed the application through a Kubernetes Service and AWS Load Balancer.
+## Technical Projects
 
-### Job Application Agent — built project
+### AWS EKS Application Deployment
+**AWS | Amazon EKS | Amazon ECR | Kubernetes**
+
+*Guided hands-on implementation*
+
+- Created an Amazon EKS cluster using the AWS Management Console and AWS CLI with guidance.
+- Deployed an application by modifying existing Kubernetes manifests and working with Pods, Deployments and Services.
+- Integrated Amazon ECR with the EKS deployment workflow.
+- Investigated deployment issues involving Pods stuck in Pending and CrashLoopBackOff states.
+- Worked through IAM access problems and Kubernetes Service connectivity issues.
+- Exposed the application using a Kubernetes Service and AWS Load Balancer and verified application accessibility.
+
+### Job Application Agent
+**Python | APIs | YAML | Git | GitHub Actions**
 
 Repository: https://github.com/Hussiang/job-application-agent
 
-- Python-based job discovery and opportunity evaluation.
-- YAML-driven profile and scoring configuration.
-- API-based job discovery, ranking and duplicate handling.
-- Telegram notifications and application tracking.
-- Automated tests and Git-based project maintenance.
+- Built a Python-based application to discover and evaluate job opportunities against a configurable job profile.
+- Integrated job discovery APIs and developed logic for relevance scoring, filtering and duplicate handling.
+- Used YAML configuration to manage job-search preferences and scoring criteria.
+- Added Telegram notifications and application-tracking functionality.
+- Organised the application into separate modules and worked on automated tests, documentation and Git-based version control.
 
-## Skills by context
+## Technical Skills
 
-**Professional work:** AWS Management Console, AWS CLI, EC2, IAM, CloudWatch Logs, SQL, Excel, QuickSight, Tampermonkey, JavaScript, internal operational tools.
+| Area | Skills |
+|---|---|
+| Cloud and AWS | AWS Management Console, AWS CLI, EC2, IAM, CloudWatch, EKS, ECR, S3, VPC fundamentals |
+| Containers and orchestration | Docker fundamentals, Kubernetes Pods, Deployments, Services |
+| Infrastructure and CI/CD | Terraform fundamentals, Git, GitHub Actions, Jenkins concepts |
+| Operating systems | Linux, Ubuntu, file permissions, processes, services, logs and troubleshooting |
+| Programming and automation | Python, Bash, JavaScript, Tampermonkey |
+| Data and operations | SQL, Microsoft Excel, Amazon QuickSight, production support, operational troubleshooting, workflow automation |
 
-**Projects / hands-on learning:** Linux, Python, Docker fundamentals, Kubernetes, Amazon EKS, Amazon ECR, Terraform fundamentals, Git, GitHub Actions.
+## Certification
 
-**Conceptual learning:** Jenkins CI/CD.
-
-## Certification history
-
-AWS Certified Solutions Architect – Associate (SAA-C03), previously earned; expired November 2026. Not currently active.
+**AWS Certified Solutions Architect – Associate (SAA-C03)**  
+Previously earned; expired in 2026. Not currently active.
 
 ## Education
 
-B.Tech, Mechanical Engineering — MVGR College of Engineering, 2021.
+**Bachelor of Technology — Mechanical Engineering**  
+MVGR College of Engineering | 2021
 
-## Scope and accuracy
+## Scope and Accuracy
 
-This portfolio distinguishes professional operational experience from personal project implementation and learning. It does not claim production ownership of AWS infrastructure, Kubernetes clusters, Terraform provisioning, Jenkins pipelines, Prometheus or Grafana at Amazon.
+This profile separates professional operational experience from guided project work and ongoing technical learning. The EKS deployment is presented as a guided hands-on project, not production infrastructure ownership. Jenkins is listed as conceptual knowledge; Terraform and Docker are listed at fundamentals level. No claim is made of owning production Kubernetes, Terraform provisioning, Jenkins pipelines, Prometheus or Grafana at Amazon.
