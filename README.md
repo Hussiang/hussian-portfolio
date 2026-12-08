@@ -21,8 +21,7 @@ Project work complements this operational background through an AWS EKS applicat
 
 - Support production operations across OEM, Video Support and Workflow processes, investigating workflow discrepancies and coordinating resolution with relevant teams.
 - Use AWS Management Console and AWS CLI to inspect EC2 resources, review CloudWatch logs and carry out assigned operational activities involving EC2 and IAM.
-- Investigate operational issues using internal tools, ticket data, process documentation and SQL-assisted analysis.
-- Perform Linux and system troubleshooting, including process, service, log and CPU, memory and disk utilization checks.
+- Investigate operational issues using JIRA and internal ticketing tools, ticket data, process documentation and SQL-assisted analysis.
 - Identify repetitive tasks in brand research and ticket processing and contribute to browser automation solutions using JavaScript and Tampermonkey.
 - Define automation requirements, review AI-assisted code, test workflows against production tickets and refine behaviour based on execution results.
 - Validate reason-code selection, ticket submission, duplicate-submission safeguards and subsequent ticket loading.
@@ -60,7 +59,7 @@ Repository: https://github.com/Hussiang/job-application-agent
 |---|---|
 | Cloud operations | AWS Management Console, AWS CLI, EC2, IAM, CloudWatch |
 | AWS project exposure | EKS, ECR, VPC fundamentals, AWS Load Balancer |
-| Operating systems | Linux, Ubuntu, Windows 10/11 troubleshooting |
+| Operating systems | Linux, Ubuntu; process, service and log troubleshooting; CPU, memory and disk utilization checks; Windows 10/11 troubleshooting |
 | Containers and orchestration | Docker fundamentals, Kubernetes Pods, Deployments, Services |
 | Infrastructure and CI/CD | Terraform fundamentals, Git, GitHub Actions, Jenkins concepts |
 | Programming and automation | Python, Bash, JavaScript, Tampermonkey |
